@@ -33,7 +33,7 @@
 
 ## 💬 Community & Support
 
-* Join our [Discord Server](https://discord.gg/YpVxs3zAzq) for support, feedback, and updates.
+* Join our [Discord Server](https://discord.gg/xHv9sHYZVA) for support, feedback, and updates.
 * Submit bug reports or feature requests on the [GitHub Issues Tracker](https://github.com/AbsentServices/fcbootprotector/issues), including your current **RuneLite Client Version** and step-by-step reproduction info.
 
 ---
